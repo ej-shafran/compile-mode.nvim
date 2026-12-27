@@ -61,7 +61,7 @@ jobs:
         if: matrix.os == 'macos-latest'
 
       - name: Install Neovim
-        uses: ej-shafran/setup-neovim-action@v1
+        uses: MunifTanjim/setup-neovim-action@v1.1.1
         with:
           tag: v${{ matrix.nvim_version }}
         if: matrix.os != 'windows-latest'
