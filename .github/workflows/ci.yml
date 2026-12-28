@@ -18,6 +18,7 @@ jobs:
     name: Tests
 
     strategy:
+      max-parallel: 3
       matrix:
         os:
           - ubuntu-latest
