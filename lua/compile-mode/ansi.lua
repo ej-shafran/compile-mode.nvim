@@ -1,4 +1,5 @@
 local log = require("compile-mode.log")
+local utils = require("compile-mode.utils")
 
 -- Lua pattern building blocks for ANSI escape sequence processing.
 -- All patterns are sourced from Emacs' ansi-color.el and ansi-osc.el.
@@ -349,6 +350,7 @@ function M.buf_set_lines(bufnr, start, end_, lines)
 			vim.api.nvim_set_option_value("modifiable", false, { buf = bufnr })
 		end
 	end)
+	utils.auto_scroll(bufnr)
 end
 
 function M.reset()
