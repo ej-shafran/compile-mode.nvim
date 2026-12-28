@@ -5,7 +5,8 @@ describe("auto_scroll functionality", function()
 	it("should scroll to the bottom when auto_scroll is true", function()
 		helpers.setup_tests()
 
-		helpers.compile({ args = "printf '\\n\\n\\n'" })
+		helpers.compile({ args = "printf '\\n\\n\\n' && sleep 1" }, true)
+		helpers.wait_ms(300)
 
 		local bufnr = helpers.get_compilation_bufnr()
 		local winid = vim.fn.bufwinid(bufnr)
