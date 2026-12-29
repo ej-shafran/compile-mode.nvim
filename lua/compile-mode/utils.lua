@@ -253,6 +253,17 @@ function M.clear_diagnostics()
 	vim.diagnostic.reset(compile_mode_ns)
 end
 
+---@param bufnr integer
+function M.auto_scroll(bufnr)
+	local config = require("compile-mode.config.internal")
+	if not config.auto_scroll then
+		return
+	end
+	vim.api.nvim_buf_call(bufnr, function()
+		vim.cmd("normal G")
+	end)
+end
+
 --- @type string|nil
 local last_corrected_dir = nil
 
