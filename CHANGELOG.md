@@ -11,6 +11,7 @@ Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to
 ### Fixed
 
 - Correctly resolve file locations for quickfix list and diagnostics - by [@kkanden](https://github.com/kkanden)
+- Fix `auto_scroll` behavior - with help from [@babochyk](https://github.com/babochyk)
 
 ## [5.16.0] - 2026-09-23
 
